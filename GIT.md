@@ -1,11 +1,11 @@
 # Fluxo básico
 ## Clonando o projeto
-Faz uma cópia local do projeto 
+Faz uma cópia local do projeto
 
 `git clone https://github.com/coronagis/site.git`
 
 ## Criando nova branch
-Primeiro garantir que a sua branch master esteja atualizada
+Sempre, antes de iniciar alguma nova atividade, garanta que o código local está sincronizado com o repositório remoto
 
 `git pull origin master`
 
