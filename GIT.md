@@ -1,5 +1,7 @@
 # Fluxo básico
 ## Clonando o projeto
+Faz uma cópia local do projeto 
+
 `git clone https://github.com/coronagis/site.git`
 
 ## Criando nova branch
